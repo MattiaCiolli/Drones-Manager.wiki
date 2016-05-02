@@ -1,7 +1,11 @@
 # CO1: inviaSpecificheOrdine
+
 **Operazione** inviaSpecificheOrdine()
+
 **Riferimenti** caso d'uso: Richiedi Trasporto Merci
+
 **Precondizioni** nessuna
+
 **Postcondizioni** 
 * E' stato creato un'istanza lm di tipo **ListaMerce** ( creazione istanza)
 * E' stato inizializzato l'attributo lm.listaId  ( modifica attributo )
