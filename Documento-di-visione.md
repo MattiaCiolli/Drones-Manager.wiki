@@ -1,4 +1,6 @@
 #Drones Manager#
-##Document Vision 1.0## 
+##Document Vision 1.0
+
+![](https://github.com/MattiaCiolli/Drones-Manager/blob/master/Immagini%20Documento%20Visione/drone.jpg)
 
 
