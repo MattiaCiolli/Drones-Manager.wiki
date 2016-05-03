@@ -24,7 +24,21 @@
 **Precondizioni** è in corso la verifica delle specifiche dell'ordine.
 
 **Postcondizioni** 
-* E' stato associata la classe d con n di tipo Normative (associazione formata )
+* E' stato associata la classe d con n di tipo Normative ( associazione formata )
+* E' stato modificato l'attributo d.validità ( modifica attributo )
+
+# CO3: analizzaListaMerce
+
+Il sistema analizza ciascun elemento della lista merce ed individua il drone e la sua configurazione necessaria.
+
+**Operazione** analizzaListaMerce()
+
+**Riferimenti** caso d'uso: Richiedi Trasporto Merci
+
+**Precondizioni** è in corso la verifica delle specifiche dell'ordine.
+
+**Postcondizioni** 
+* E' stato associata la classe d con n di tipo Normative ( associazione formata )
 * E' stato modificato l'attributo d.validità ( modifica attributo )
 
 
