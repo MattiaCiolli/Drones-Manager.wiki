@@ -7,3 +7,5 @@
 **inviaSpecificheOrdine:** contratto delle operazioni in cui per specifiche ordine si intende la lista della merce e l'indirizzo di destinazione che l'impresa invia al sistema.
 
 **validità:** è un attributo di Destinazione. E' una stringa che contiene il risultato della verifica della destinazione. Potrebbe essere ad esempio "OK" oppure "Troppo Distante" ecc ecc.
+
+**tipoTrasporto:** è un attributo della classe DescrizioneProdotto che determina la configurazione necessaria del drone per trasportare la merce a cui si riferisce.
