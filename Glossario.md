@@ -9,3 +9,5 @@
 **validità:** è un attributo di Destinazione. E' una stringa che contiene il risultato della verifica della destinazione. Potrebbe essere ad esempio "OK" oppure "Troppo Distante" ecc ecc.
 
 **tipoTrasporto:** è un attributo della classe DescrizioneProdotto che determina la configurazione necessaria del drone per trasportare la merce a cui si riferisce.
+
+**tipo-quantitaMezzo** è un attributo della classe Ordine che specifica quanti droni (mezzi di trasporto) di ogni tipo servono.
