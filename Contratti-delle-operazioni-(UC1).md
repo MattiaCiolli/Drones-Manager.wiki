@@ -14,6 +14,7 @@
 * E' stato inizializzato l'attributo d.indirizzo  ( modifica attributo )
 * E' stato associato d con o ( associazione formata )
 * E' stato inizializzato o.stato con "In Verifica"
+* E' stato associato i di tipo **Impresa** con o di tipo **Ordine**
 
 # CO2: verificaDestinazione
 
@@ -38,23 +39,25 @@ Il sistema analizza ciascun elemento della lista merce ed individua il drone e l
 **Precondizioni** è in corso la verifica delle specifiche dell'ordine.
 
 **Postcondizioni** 
-* E' stata associata la classe cp di tipo CatalogoProdotti con la classe dp di tipo DescrittoreProdotto ( associazione formata )
-* E' stata associata la classe m di tipo Merce con la classe dp ( associazione formata )
-* E' stata associata la classe m con la classe lm
-* E' stata modificato l'attributo pesoTotale e volumeTotale in lm.pesoTotale e lm.volumeTotale
-* E' stata modificato l'attributo tipo-quantitaMezzo di o.tipo-quantitaMezzo
+* E' stata associata la classe cp di tipo **CatalogoProdotti** con la classe dp di tipo **DescrittoreProdotto**( associazione formata )
+* E' stata associata la classe m di tipo **Merce** con la classe dp ( associazione formata )
+* E' stata associata la classe m con la classe lm ( associazione formata )
+* E' stata modificato l'attributo pesoTotale e volumeTotale in lm.pesoTotale e lm.volumeTotale ( modifica attributo )
+* E' stata modificato l'attributo tipo-quantitaMezzo di o.tipo-quantitaMezzo ( modifica attributo )
 
 
 # CO4: 
 
-**Operazione** analizzaListaMerce()
+**Operazione** verificaDisponibilitaRisorse()
 
 **Riferimenti** caso d'uso: Richiedi Trasporto Merci
 
 **Precondizioni** è in corso la verifica delle specifiche dell'ordine.
 
 **Postcondizioni** 
-* E' stata associata la classe cp di tipo CatalogoProdotti con la classe dp di tipo DescrittoreProdotto ( associazione formata )
-* E' stata associata la classe m di tipo Merce con la classe dp ( associazione formata )
-* E' stata associata la classe m con la classe lm
-
+* E' stata associata la classe a di tipo **AddettoDrone** con la classe la di tipo **ListaAddetti** ( associazione formata )
+* E' stata associata la classe p di tipo **Pilota** con la classe lp di tipo **ListaPiloti** ( associazione formata )
+* E' stata associata la classe d di tipo **Drone** con la classe ld di tipo **ListaDroni** ( associazione formata )
+* Sono stati modificati gli attributi disponibilitaDroni, disponibilitaPiloti e disponbilitaAddetti in o. ( modifica attributo )
+* Sono state associate le classi a, p, d con la classe o ( associazione formata )
+* 
