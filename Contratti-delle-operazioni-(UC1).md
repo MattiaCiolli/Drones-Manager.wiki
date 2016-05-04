@@ -46,7 +46,7 @@ Il sistema analizza ciascun elemento della lista merce ed individua il drone e l
 * E' stata modificato l'attributo tipo-quantitaMezzo di o.tipo-quantitaMezzo ( modifica attributo )
 
 
-# CO4: 
+# CO4: **verificaDisponibilitaRisorse**
 
 **Operazione** verificaDisponibilitaRisorse()
 
