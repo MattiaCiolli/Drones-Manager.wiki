@@ -42,9 +42,8 @@ Il sistema analizza ciascun elemento della lista merce ed individua il drone e l
 * E' stata associata la classe m di tipo Merce con la classe dp ( associazione formata )
 * E' stata associata la classe m con la classe lm
 
-# CO3: analizzaListaMerce
 
-Il sistema analizza ciascun elemento della lista merce ed individua il drone e la sua configurazione necessaria.
+# CO4: 
 
 **Operazione** analizzaListaMerce()
 
