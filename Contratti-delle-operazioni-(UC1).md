@@ -38,7 +38,22 @@ Il sistema analizza ciascun elemento della lista merce ed individua il drone e l
 **Precondizioni** è in corso la verifica delle specifiche dell'ordine.
 
 **Postcondizioni** 
-* E' stato associata la classe d con n di tipo Normative ( associazione formata )
-* E' stato modificato l'attributo d.validità ( modifica attributo )
+* E' stata associata la classe cp di tipo CatalogoProdotti con la classe dp di tipo DescrittoreProdotto ( associazione formata )
+* E' stata associata la classe m di tipo Merce con la classe dp ( associazione formata )
+* E' stata associata la classe m con la classe lm
 
+# CO3: analizzaListaMerce
+
+Il sistema analizza ciascun elemento della lista merce ed individua il drone e la sua configurazione necessaria.
+
+**Operazione** analizzaListaMerce()
+
+**Riferimenti** caso d'uso: Richiedi Trasporto Merci
+
+**Precondizioni** è in corso la verifica delle specifiche dell'ordine.
+
+**Postcondizioni** 
+* E' stata associata la classe cp di tipo CatalogoProdotti con la classe dp di tipo DescrittoreProdotto ( associazione formata )
+* E' stata associata la classe m di tipo Merce con la classe dp ( associazione formata )
+* E' stata associata la classe m con la classe lm
 
