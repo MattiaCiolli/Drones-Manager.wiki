@@ -11,3 +11,5 @@
 **tipoTrasporto:** è un attributo della classe DescrizioneProdotto che determina la configurazione necessaria del drone per trasportare la merce a cui si riferisce.
 
 **tipo-quantitaMezzo** è un attributo della classe Ordine che specifica quanti droni (mezzi di trasporto) di ogni tipo servono.
+
+**tempoStimato** è un attributo della classe Ordine che esprime ( in minuti ) il tempo totale necessario per evadere l'ordine, ovvero il tempo per arrivare al magazzino, il tempo per arrivare a destinazione e infine il tempo di rientro.  
