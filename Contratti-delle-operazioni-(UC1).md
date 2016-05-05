@@ -58,6 +58,6 @@ Il sistema analizza ciascun elemento della lista merce ed individua il drone e l
 * E' stata associata la classe a di tipo **AddettoDrone** con la classe la di tipo **ListaAddetti** ( associazione formata )
 * E' stata associata la classe p di tipo **Pilota** con la classe lp di tipo **ListaPiloti** ( associazione formata )
 * E' stata associata la classe d di tipo **Drone** con la classe ld di tipo **ListaDroni** ( associazione formata )
-* Sono stati modificati gli attributi disponibilitaDroni, disponibilitaPiloti e disponbilitaAddetti in o. ( modifica attributo )
-* Sono state associate le classi a, p, d con la classe o ( associazione formata )
-* 
+* Sono state associate le classi la, lp, ld con la classe s di tipo Scheduler ( associazione formata )
+* E' stato modificato l'attributo o.tempoStimato ( modifica attributo )
+* E' stato modificato l'attributo listaSlot di planner associato a p 
