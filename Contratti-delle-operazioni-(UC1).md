@@ -43,7 +43,7 @@ Il sistema analizza ciascun elemento della lista merce ed individua il drone e l
 * E' stata associata la classe m di tipo **Merce** con la classe dp ( associazione formata )
 * E' stata associata la classe m con la classe lm ( associazione formata )
 * E' stata modificato l'attributo pesoTotale e volumeTotale in lm.pesoTotale e lm.volumeTotale ( modifica attributo )
-* E' stata modificato l'attributo tipo-quantitaMezzo di o.tipo-quantitaMezzo ( modifica attributo )
+* E' stata modificato l'attributo o.tipo-quantitaMezzo ( modifica attributo )
 
 
 # CO4: **verificaDisponibilitaRisorse**
