@@ -1,7 +1,7 @@
 # Regola 1
-In caso di consegna merce il trasporto avviene nel più breve tempo possibile.
+In caso di consegna merce il trasporto avviene nel più breve tempo possibile e comunque in giornata. 
 
-**Sorgente:** è una politica aziendale volta a massimizzare il numero di ordini evasi nella giornata e per ridurre i tempi di consegna.
+**Sorgente:** è una politica aziendale volta a massimizzare il numero di ordini evasi nella giornata e per ridurre i tempi di consegna. Inoltre da un'indagine di marketing risulta che i clienti che usufruiscono di questa tipologia di servizio vogliono che avvenga in giornata.
 
 **Modificabilità:** bassa
 
@@ -11,3 +11,4 @@ In caso di prenotazione drone il servizio verrà erogato in un intervallo di tem
 **Sorgente:** politiche interne aziendali relative alla logistica e alla pianificazione del lavoro.
 
 **Modificabilità:** bassa
+
