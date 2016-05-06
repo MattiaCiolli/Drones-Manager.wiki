@@ -17,3 +17,7 @@
 **tipo-quantitaMezzo** è un attributo della classe Ordine che specifica quanti droni (mezzi di trasporto) di ogni tipo servono.
 
 **tempoStimato** è un attributo della classe Ordine che esprime ( in minuti ) il tempo totale necessario per evadere l'ordine, ovvero il tempo per arrivare al magazzino, il tempo per arrivare a destinazione e infine il tempo di rientro.  
+
+**Scheduler** è colui che verifica la disponibilità delle risorse ( Piloti, Droni e Addetti ) e li sincronizza tra di loro.
+
+**Planner** modelizza "l'agenda" di ciascuna risorsa specificando se in una determinato slot temporale questa è libera, occupata o in stallo.
