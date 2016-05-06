@@ -1,3 +1,36 @@
+# CO1: nuovoOrdine
+**Operazione** nuovoOrdine()
+**Riferimenti** caso d'uso: Richiedi Trasporto Merci
+**Precondizioni** nessuna
+
+
+# CO2: inserisciDestinazione
+**Operazione** inserisciDestinazione(indirizzo:Indirizzo)
+**Riferimenti** caso d'uso: Richiedi Trasporto Merci
+
+
+# CO3: selezionaProdotto
+**Operazione** selezionaProdotto(idProdotto:IdProdotto, quantità:integer)
+**Riferimenti** caso d'uso: Richiedi Trasporto Merci
+
+
+# CO4: confermaMerce
+**Operazione** confermaMerce()
+**Riferimenti** caso d'uso: Richiedi Trasporto Merci
+
+
+# CO5: confermaOrdine
+**Operazione** confermaOrdine()
+**Riferimenti** caso d'uso: Richiedi Trasporto Merci
+
+
+
+
+
+
+
+
+
 # CO1: inviaSpecificheOrdine
 
 **Operazione** inviaSpecificheOrdine()
