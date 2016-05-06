@@ -9,3 +9,5 @@ Note:
 * Richiesta potrebbe chiamarsi Ordine
 * Status è un attributo
 * Quando una richiesta ( Ordine ) viene confermata successe qualcosa nelle vendite
+
+Sono state aggiunte in fase di realizzazione del Modello Concettuale delle Classi Scheduler, Planner e Slot. 
