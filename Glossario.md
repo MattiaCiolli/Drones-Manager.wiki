@@ -23,3 +23,6 @@
 **Planner** modelizza "l'agenda" di ciascuna risorsa specificando se in una determinato slot temporale questa è libera, occupata o in stallo.
 
 **listaStep** rappresenta la sincronizzazione tra i droni, gli addetti e i piloti relativi all'ordine.
+
+**ContatoreDroni** la classe incaricata di valutare il numero dei droni, il tipo e il prezzo relativi alla lista merce dell'ordine.
+
