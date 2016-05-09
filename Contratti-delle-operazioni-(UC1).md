@@ -6,6 +6,9 @@
 
 **Precondizioni** nessuna
 
+**Postcondizioni** 
+* E' stato creata un'istanza ordine di tipo **Ordine** ( creazione istanza )
+* E' stato associato ordine con impresa di tipo **Impresa** ( associazione formata )
 
 # CO2: inserisciDestinazione
 
@@ -13,6 +16,13 @@
 
 **Riferimenti** caso d'uso: Richiedi Trasporto Merci
 
+**Precondizioni** è in corso la verifica delle specifiche dell'ordine.
+
+**Postcondizioni** 
+* E' stata creata un'istanza destinazione di tipo **Destinazione** ( creazione istanza )
+* E' stato associato destinazione con normative di tipo **Normative** ( associazione formata )
+* E' stato associato ordine con destinazione ( associazione formata )
+* E' stato inizializzato l'attributo destinazione.indirizzo con l'indirizzo di destinazione ( modifica attributo )
 
 # CO3: selezionaProdotto
 
@@ -20,7 +30,14 @@
 
 **Riferimenti** caso d'uso: Richiedi Trasporto Merci
 
+**Precondizioni** è in corso la verifica delle specifiche dell'ordine.
 
+**Postcondizioni** 
+* E' stata associata la classe a di tipo **AddettoDrone** con la classe la di tipo **ListaAddetti** ( associazione formata )
+* E' stata associata la classe p di tipo **Pilota** con la classe lp di tipo **ListaPiloti** ( associazione formata )
+* E' stata associata la classe d di tipo **Drone** con la classe ld di tipo **ListaDroni** ( associazione formata )
+* Sono state associate le classi la, lp, ld con la classe s di tipo Scheduler ( associazione formata )
+* E' stato modificato l'attributo o.tempoStimato ( modifica attriuto )
 # CO4: confermaMerce
 
 **Operazione** confermaMerce()
