@@ -25,6 +25,8 @@
 * E' stato associato destinazione con normative di tipo **Normative** ( associazione formata )
 * E' stato associato ordine con destinazione ( associazione formata )
 * E' stato inizializzato l'attributo destinazione.indirizzo con l'indirizzo di destinazione ( modifica attributo )
+* E' stata istanziata la classe listaMerce di tipo **ListaMerce**  ( creazione istanza )
+* E' stato associato listaMerce con ordine ( associazione formata )
 
 # CO3: selezionaProdotto
 
@@ -36,11 +38,9 @@
 
 **Postcondizioni** 
 
-* E' stata istanziata la classe listaMerce di tipo **ListaMerce**  ( creazione istanza )
 * E' stata istanzata la classe merce di tipo **Merce** ( creazione di istanza )
 * E' stata associata la classe listaMerce con la classe merce ( associazione formata )
 * E' stata associata la classe descrizioneProdotto con la classe merce ( associazione formata )
-* E' stata associata la classe ordine con la classe listaMerce ( associazione formata )
 * E' stato inizializzato l'attributo merce.idProdotto ( modifica attributo )
 * E' stato modificato l'attributo merce.quantità ( modifica attributo )
 
