@@ -43,6 +43,9 @@
 * E' stata associata la classe descrizioneProdotto con la classe merce ( associazione formata )
 * E' stato inizializzato l'attributo merce.idProdotto ( modifica attributo )
 * E' stato modificato l'attributo merce.quantità ( modifica attributo )
+* E' stato modificato l'attributo ordine.numeroDroni ( modifica attributo )
+* E' stato modificato l'attributo ordine.TipoDroni ( modifica attributo )
+* E' stato modificato l'attributo ordine.prezzoTotale ( modifica attributo )
 
 # CO4: confermaMerce
 
