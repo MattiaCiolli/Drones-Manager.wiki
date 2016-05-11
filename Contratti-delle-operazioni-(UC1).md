@@ -8,7 +8,7 @@
 
 **Postcondizioni** 
 * E' stato creata un'istanza ordine di tipo **Ordine** ( creazione istanza )
-* E' stato associato ordine con impresa di tipo **Impresa** ( associazione formata )
+* E' stato associato ordine con centralinista di tipo **Centralinista** ( associazione formata )
 * E' stata associata la classe descrizioneProdotto di tipo **DescrizioneProdotto** con la classe catalogoProdotti  di tipo **CatalogoProdotti** ( associazione formata )
 * E' stata associata la classe catalogoProdotti con la classe impresa ( associazione formata )
 
