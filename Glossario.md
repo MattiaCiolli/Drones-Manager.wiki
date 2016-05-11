@@ -26,3 +26,5 @@
 
 **ContatoreDroni** la classe incaricata di valutare il numero dei droni, il tipo e il prezzo relativi alla lista merce dell'ordine.
 
+**Centralinista** la classe che rappresenta gli addetti dell'impresa che prendono gli ordini dai clienti e richiedono i servizi all'impresa che impiegano droni.
+
