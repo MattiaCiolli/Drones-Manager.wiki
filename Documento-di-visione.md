@@ -41,3 +41,17 @@ Gli utenti sono ora meglio descritti nella seguente tabella.
 ***Descrizione:*** Utente che richiede servizi
 
 ***Responsabilità:*** Fornire informazioni fondamentali l’adempimento delle richieste. In alcuni casi queste informazioni devo essere memorizzate all’interno del database del software.
+
+
+***Utente:*** Amministratore del sistema
+
+***Descrizione:*** Gestisce i permessi per l’accesso al software dei vari utenti.
+
+***Responsabilità:*** Istanzia una tipologia di	utenti e gli associa i relativi	permessi.
+
+
+***Utente:*** Piccole-medie imprese
+
+***Descrizione:*** Utente che richiede servizi
+
+***Responsabilità:*** Fornire informazioni fondamentali l’adempimento delle richieste. In alcuni casi queste informazioni devo essere memorizzate all’interno del database del software.
