@@ -10,9 +10,9 @@ Matteo Polsinelli Davide Giancola Mattia Ciolli
 Questo documento di visione riguarda il progetto Drones Manager che verrà sviluppato da Matteo Polsinelli, Davide Giancola e Mattia Ciolli. Il team realizzerà un software di tipo client-server ideato per una società che fornisce servizi, ad altre aziende, mediante l’impiego di droni. Le tipologie di servizio sono diversificate:
 
 1. consegna a domicilio di merci che possono richiedere anche particolari condizioni di trasporto (prodotti che devono essere conservati ad una fissata temperature e medicinali);
-2. servizidivideosorveglianza;
-3. serviziditipopubblicitario(tramiteadesempiostriscioni);
-4. serviziodivideoripresadieventi.
+2. servizi di videosorveglianza;
+3. servizi di tipo pubblicitario ( tramiteadesempiostriscioni );
+4. servizio di video ripresa di eventi.
 
 **Perché i droni?**
 Il drone è un velivolo estremamente versatile. Con piccole riconfigurazioni può essere trasformato da un mezzo di trasporto merci a un sistema di video sorveglianza e monitoraggio. Grandi compagnie di vendita online, come Amazon e Walmart, stanno sperimentando ad esempio servizi di consegna a domicilio proprio attraverso questi velivoli. Drones Deliver è pensato per quelle aziende che si stanno interessando a questo mercato emergente. Lo scopo del software è quello di permettere una efficiente e organizzata gestione della flotta dei droni. Inoltre si occupa dello scambio di informazioni tra l’azienda che possiede i velivoli e i propri clienti. I potenziali clienti sono piccole-medie imprese che vogliono, ad esempio, fornire servizi di consegna a domicilio ma che non possono permettersi un proprio sistema di trasporto.
