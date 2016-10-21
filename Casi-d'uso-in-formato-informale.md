@@ -22,3 +22,9 @@ Il sistema invia al pilota tutti gli step della missione. Il pilota fa decollare
 L'azienda richiede un servizio e viene riservato un drone per tale servizio in modo da far determinare al sistema se in un determinato momento sono disponibili droni.
 L'azienda richiede un servizio (indipendentemente riprese, sorveglianza o pubblicità) al sistema che cerca un drone disponibile per la data del servizio richiesto. Insieme al drone prenota anche un pilota per quella data. Il sistema può prenotare lo stesso drone per più servizi in un giorno, facendo una stima sui tempi di ogni singola missione. Lo stato e la configurazione necessaria del drone sono salvati nel sistema e il drone rimane "occupato" da un'ora prima della missione fino alla fine della missione stessa più un ora. Il pilota "libererà" il drone una volta compiuta la missione. Nell'ora prima di questa, il drone viene preparato dall'addetto. Il sistema fornisce un preventivo all'azienda.
 Le ore prima e dopo sono ore di "servizio" in cui i droni vengono configurati, riparati e ricaricati. Inoltre i piloti si prendono una pausa. Forse basta mezz'ora se le batterie sono smontabili.
+
+## UC5 Gestisci merce
+L'azienda effettua il login sul sistema e carica il proprio DB di prodotti, corredato da tipologie droni per ogni oggetto, sul DB del sistema (così basta comunicare data, posizione e codice prodotto). In questo modo l'addetto sa già come configurare il drone.
+
+## UC6 Gestisci utenti
+L'azienda richiede l'iscrizione al servizio all'amministratore. L'amministratore inserisce le credenziali dell'azienda nel sistema e le fornisce l'accesso alla parte "utente", quindi ai servizi dei droni. L'iscrizione viene notificata all'azienda dal sistema comunicandole le credenziali d'accesso via mail. I clienti sono salvati nel DB: Admin può modificare e cancellare i clienti tramite il sistema su richiesta dell'azienda o per motivi vati. 
