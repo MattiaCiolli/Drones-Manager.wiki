@@ -11,7 +11,7 @@ Questo documento di visione riguarda il progetto Drones Manager che verrà svil
 
 1. consegna a domicilio di merci che possono richiedere anche particolari condizioni di trasporto (prodotti che devono essere conservati ad una fissata temperature e medicinali);
 2. servizi di videosorveglianza;
-3. servizi di tipo pubblicitario ( tramiteadesempiostriscioni );
+3. servizi di tipo pubblicitario ( tramite ad esempio striscioni );
 4. servizio di video ripresa di eventi.
 
 **Perché i droni?**
