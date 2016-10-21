@@ -1,4 +1,4 @@
-# Casi d'uso in formato breve (ideazione)
+# Ideazione
 
 
 | Utente        | Obiettivo     | Nome  |
