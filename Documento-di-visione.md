@@ -38,11 +38,6 @@ Gli utenti sono ora meglio descritti nella seguente tabella.
 |Utente        | Descrizione     | Responsabilità  |
 | ------------- |:-------------| :-----|
 | Piccole-medie imprese      | Utente che richiede servizi | Utente che richiede servizi|
-
 | Amministratore del sistema     |  Gestisce i permessi per l’accesso al software dei vari utenti.  |   Gestisce i permessi per l’accesso al software dei vari utenti.|
-
 | Addetto al drone     |  Gestisce gli aspetti logistici del drone. |   Riceve la missione (dal software) e prepara la configurazione fisica del drone per tale compito. A questo punto notifica al software che il velivolo è pronto alla partenza. In più esegue la manutenzione batterie ad qualora si necessario.|
-
 | Pilota     |  Pilota il drone |  Riceve dal software la richiesta da portare a termine. Guida il drone attraverso gli step necessari e ne notifica di volta in volta lo status al software (in consegna, in rientro ecc).|
-
-
