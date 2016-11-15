@@ -35,22 +35,14 @@ Una fetta degli utenti del software sono le piccole-medie imprese che vogliono u
 L’altra fetta di utenti è rappresentata da tutto il personale dell’azienda che possiede la flotta di droni. Tra questi possiamo menzionare l’amministratore di sistema, gli addetti ai droni (si occupano della configurazione fisica dei droni e della loro manutenzione) e i piloti.
 Gli utenti sono ora meglio descritti nella seguente tabella.
 
-***Utente:*** Piccole-medie imprese
+|Utente        | Descrizione     | Responsabilità  |
+| ------------- |:-------------| :-----|
+| Piccole-medie imprese      | Utente che richiede servizi | Utente che richiede servizi|
 
-***Descrizione:*** Utente che richiede servizi
+| Amministratore del sistema     |  Gestisce i permessi per l’accesso al software dei vari utenti.  |   Gestisce i permessi per l’accesso al software dei vari utenti.|
 
-***Responsabilità:*** Fornire informazioni fondamentali l’adempimento delle richieste. In alcuni casi queste informazioni devo essere memorizzate all’interno del database del software.
+| Addetto al drone     |  Gestisce gli aspetti logistici del drone. |   Riceve la missione (dal software) e prepara la configurazione fisica del drone per tale compito. A questo punto notifica al software che il velivolo è pronto alla partenza. In più esegue la manutenzione batterie ad qualora si necessario.|
 
-
-***Utente:*** Amministratore del sistema
-
-***Descrizione:*** Gestisce i permessi per l’accesso al software dei vari utenti.
-
-***Responsabilità:*** Istanzia una tipologia di	utenti e gli associa i relativi	permessi.
+| Pilota     |  Pilota il drone |  Riceve dal software la richiesta da portare a termine. Guida il drone attraverso gli step necessari e ne notifica di volta in volta lo status al software (in consegna, in rientro ecc).|
 
 
-***Utente:*** Piccole-medie imprese
-
-***Descrizione:*** Utente che richiede servizi
-
-***Responsabilità:*** Fornire informazioni fondamentali l’adempimento delle richieste. In alcuni casi queste informazioni devo essere memorizzate all’interno del database del software.
