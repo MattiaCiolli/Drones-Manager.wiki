@@ -55,7 +55,7 @@
 
 * E' stata istanziata la classe task di tipo **Task** ( creazione di istanza )
 * E' stato associata ord con task ( associazione formata )
-* E' stato associato task con Scheduler ( associazione formata )
+* E' stato associato task con **Scheduler** ( associazione formata )
 * task.droniAssegnati, task.addettiDroniAssegnati, task.pilotiAssegnati sono state inizializzate ( modifica di attributo )
 * agendaPilota.slot[], agendaDrone.slot[], agendaAddettoDrone.slot[] è stato assegnato il valore stallo ( modifica di attributo ) 
 
