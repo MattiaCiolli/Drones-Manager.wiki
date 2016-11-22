@@ -1,9 +1,10 @@
 # Ideazione
-## UC1 Richiedi Trasporto Merci
-Il maitre accede al software per richiede il trasporto delle merci tramite drone. 
-Il sistema analizza la lista della marce e l'indirizzo del destinatario per verificare i tempi di disponibiltà di droni, addetti ai droni e piloti.
-Il maitre conferma la richiesta al sistema.
-Il sistema notifica ai piloti e agli addetti i parametri della missione (configurazioni droni, orario partenza, indirizzo desrinazione, ...).
+## UC1 Richiedi Trasporto
+Il maitre accede al software per richiede il trasporto dei pacchi tramite droni. 
+Il sistema verifica che l'indirizzo di destinazione sia valido.
+Il maitre inserisce il numero di pacchi e la dimensione.
+Il sistema mostra la fascia oraria e i prezzi di trasporto.
+Il maitre conferma l'ordine.
 
 ##  UC2 Amministra drone
 L'addetto al drone riceve i parametri di configurazione del drone dal sistema.
