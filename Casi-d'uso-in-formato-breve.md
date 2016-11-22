@@ -11,3 +11,4 @@
 | Amministratore sistema     | Gestisce gli accessi al sistema delle imprese, dei piloti e degli addetti ai droni      |   Gestisci utenti | UC6|
 | Amministratore sistema     | Gestisce il ripristino del sistema      |   Gestisci tebelle di configurazioni | UC7|
 | Amministratore sistema     | Monitora gli accessi al sistema      |   Gestisci log | UC8|
+|Cliente App | Il client tramite applicazione richiede la consegna, tramite droni, della spesa |Richiesta trasporto spesa| UC9|
