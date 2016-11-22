@@ -3,7 +3,7 @@
 
 | Utente        | Obiettivo     | Nome  | ID  |
 | ------------- |:-------------| :-----| :-----|
-| Maître      | Vuole richiedere un drone per il trasporto con una configurazione conforme al tipo di merce trasportata | Richiedi trasporto merce  | UC1 |
+| Maître      | Vuole richiedere dei droni per il trasporto di uno o più pacchi ad una certa destinazione | Richiedi trasporto| UC1 |
 | Addetto al drone     |  Gestisce la configurazione del drone per il decollo, la manutenzione ai droni, le procedure di controllo post atterraggio     |   Amministra drone | UC2|
 | Pilota drone     | Riceve l'ok al decollo, pilota il drone a destinazione, aggiorna lo status della missione (log di missione)      |   Esegui missione | UC3|
 | Amministratore Sistema      | Vuole che una certa area geografica, da lei indicata, sia: video sorvegliata dai droni o sia sorvolata da un drone con striscioni pubblicitari o sia sorvegliata e ripresa da un drone      | Riserva drone   | UC4|
