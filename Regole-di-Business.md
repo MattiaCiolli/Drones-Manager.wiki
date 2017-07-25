@@ -12,3 +12,10 @@ In caso di prenotazione drone il servizio verrà erogato in un intervallo di tem
 
 **Modificabilità:** bassa
 
+# Regola 3
+E' possibile effettuare consegne solo entro i confini della nazione di appartenenza. 
+
+**Sorgente:** politiche interne aziendali relative alla logistica e alla pianificazione del lavoro.
+
+**Modificabilità:** bassa
+
