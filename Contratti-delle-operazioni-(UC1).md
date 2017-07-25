@@ -25,8 +25,6 @@
 * E' stato associato ordine con itiner ( associazione formata )
 * E' stato inizializzato l'attributo itiner.indirizzoDestianzione con l'indirizzo di destinazione ( modifica attributo )
 * E' stato inizializzato l'attributo itiner.indirizzoMagazzino con l'indirizzo del magazzino ( modifica attributo )
-* E' stata istanziata la classe pacco di tipo **Pacco**  ( creazione istanza )
-* E' stato associato pacco con ord ( associazione formata )
 
 # CO3: selezionaPacchi
 
@@ -38,6 +36,8 @@
 
 **Postcondizioni** 
 
+* E' stata istanziata la classe pacco di tipo **Pacco**  ( creazione istanza )
+* E' stato associato pacco con ord ( associazione formata )
 * E' stato modificato l'attributo ord.listaPacchi ( modifica attributo )
 * E' stata istanziata la classe preventivo di tipo **Preventivo** ( creazione di istanza )
 * E' stata associata ord con preventivo ( associazione formata )
