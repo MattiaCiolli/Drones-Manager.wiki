@@ -10,4 +10,7 @@
 
 ## Iterazione 1
 
-**Pacco:** è il contenitore, che l'azienda fornisce alle piccole medie imprese, utilizzato per il trasporto della merce. Ci sono varie dimensioni (small, medium, large) e tipi (freddo, caldo e normale). La dimensione è un parametro di cui bisogna tener conto per il calcolo del prezzo di trasporto.
+**Cell:** sono contenitori che hanno la dimensione small, medium o large (s, m, l) e tipologia cold, hot, normal. 
+
+**Carrier:** è il contenitore, che l'azienda fornisce alle piccole medie imprese, utilizzato per il trasporto della merce. All'interno ci sono cells. Il contenitore è suddiviso in 3 piani. Ogni piano è largo n slot. 
+
