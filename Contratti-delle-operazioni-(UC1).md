@@ -17,7 +17,7 @@
 
 **Riferimenti** caso d'uso: Richiedi Trasporto
 
-**Precondizioni** è in corso la verifica delle specifiche dell'ordine.
+**Precondizioni** è stato creato un nuovo ordine.
 
 **Postcondizioni** 
 * E' stata creata un'istanza itiner di tipo **Itinerario** ( creazione istanza )
