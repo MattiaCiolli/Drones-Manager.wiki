@@ -12,5 +12,5 @@
 
 **Cell:** sono contenitori che hanno la dimensione small, medium o large (s, m, l) e tipologia cold, hot, normal. 
 
-**Carrier:** è il contenitore, che l'azienda fornisce alle piccole medie imprese, utilizzato per il trasporto della merce. All'interno ci sono cells. Il contenitore è suddiviso in 3 piani. Ogni piano è largo n slot. 
+**Carrier:** è il contenitore che l'azienda fornisce alle piccole medie imprese, utilizzato per il trasporto della merce. All'interno ci sono cells. Il contenitore è largo n slot. 
 
