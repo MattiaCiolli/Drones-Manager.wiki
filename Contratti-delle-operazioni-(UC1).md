@@ -4,12 +4,12 @@
 
 **Riferimenti** caso d'uso: Richiedi Trasporto
 
-**Precondizioni** nessuna
+**Precondizioni** 
+* Il maitre ha effettuato il login 
 
 **Postcondizioni** 
 * E' stato creata un'istanza ord di tipo **Ordine** ( creazione istanza )
 * ord è stata associata con maitre  ( associazione formata )
-* ord è stata associata con Impresa ( associazione formata )
 
 # CO2: inserisciItinerario
 
