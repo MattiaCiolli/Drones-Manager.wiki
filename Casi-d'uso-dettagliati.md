@@ -8,7 +8,7 @@
 
 **Parti interessate e interessi:** - Maitre: Vuole svolgere in maniera rapida ed efficiente il suo dovere, effettuando un ordine dal catalogo dei prodotti. 
 
-**Pre-condizioni:** Il maitre ha effettuato il login al sistema
+**Pre-condizioni:** L'impresa è identificata e autenticata tramite login del maitre, ha accesso al servizio trasporto merci e ha già predisposto un catalogo di prodotti trasportabili.	
 
 **Post-condizioni:** Vengono salvati l'indirizzo di consegna dei prodotti, il percorso che i droni dovranno seguire, la lista dei prodotti e il prezzo dell'intero ordine (prezzo scontato e prezzo non scontato).
 
