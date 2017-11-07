@@ -1,6 +1,12 @@
 # Iterazione 1
 Enterprise, Address, Regulations, Price, Path, Carrier, Currency, Hangar, Order, Product, Catalog, Maitre, ProductDescription.
 
+
+
+
+
+
+
 Note:
 * Stallo è un attributo
 * Il calcolo dei tempi potrebbe essere un metodo
