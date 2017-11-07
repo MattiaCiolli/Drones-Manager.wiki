@@ -29,7 +29,7 @@
 
 # CO3: selezionaPacchi
 
-**Operazione** productAnalysis(product<List>)
+**Operazione** productAnalysis(product:List)
 
 **Riferimenti** caso d'uso: Richiedi Trasporto
 
