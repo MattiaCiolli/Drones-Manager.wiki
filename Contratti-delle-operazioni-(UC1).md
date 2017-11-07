@@ -13,7 +13,7 @@
 
 # CO2: insertAddress
 
-**Operazione** insertAddress(deliverAddress, enterpriseAddress, hangarAddress)
+**Operazione** insertAddress(deliverAddress, enterpriseAddress)
 
 **Riferimenti** caso d'uso: Richiedi Trasporto
 
@@ -21,10 +21,9 @@
 
 **Postcondizioni** 
 * E' stata creata un'istanza addr di tipo **Address** ( creazione istanza )
-* E' stato associato addr con regulations di tipo **Regulations** ( associazione formata )
 * E' stato associato order con addr ( associazione formata )
 * E' stata creata un'istanza path di tipo **Path** ( creazione istanza )
-* E' stato associato path con regulations di tipo **Regulations** ( associazione formata )
+* E' stato inizializzato l'attributo path.addressDestination con la geometria del path ( modifica attributo )
 * E' stato associato order con path ( associazione formata )
 
 # CO3: selezionaPacchi
