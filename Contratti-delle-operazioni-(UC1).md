@@ -23,8 +23,8 @@
 * E' stata creata un'istanza addr di tipo **Address** ( creazione istanza )
 * E' stato associato order con addr ( associazione formata )
 * E' stata creata un'istanza path di tipo **Path** ( creazione istanza )
-* E' stato inizializzato l'attributo path.addressDestination con la geometria del path ( modifica attributo )
 * E' stato associato order con path ( associazione formata )
+* E' stato inizializzato l'attributo path.addressDestination con la geometria del path ( modifica attributo )
 
 # CO3: selezionaPacchi
 
@@ -32,7 +32,7 @@
 
 **Riferimenti** caso d'uso: Richiedi Trasporto
 
-**Precondizioni** è in corso la verifica delle specifiche dell'ordine.
+**Precondizioni** è stato creato un nuovo ordine e verificato l'indirizzo di destinazione.
 
 **Postcondizioni** 
 
@@ -43,15 +43,4 @@
 * E' stato modificato l'attributo carr.orderId ( modifica attributo )
 * E' stata istanziata la classe price di tipo **Price** ( creazione di istanza )
 * E' stata associata price con order ( associazione formata )
-* E' stata istanziata la classe fasciaOraria di tipo **FasciaOraria** ( creazione di istanza )
-* E' stata associata fasciaOraria con ord ( associazione formata )
 
-# CO4: confermaOrdine
-
-**Operazione** confirmOrder()
-
-**Riferimenti** caso d'uso: Richiedi Trasporto
-
-**Postcondizioni** 
-
-* E' stato modificato l'attributo ord.confirmed a true ( modifica di attributo )
