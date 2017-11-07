@@ -1,6 +1,6 @@
 # CO1: nuovoOrdine
 
-**Operazione** nuovoOrdine()
+**Operazione** newOrder()
 
 **Riferimenti** caso d'uso: Richiedi Trasporto
 
@@ -8,23 +8,24 @@
 * Il maitre ha effettuato il login 
 
 **Postcondizioni** 
-* E' stato creata un'istanza ord di tipo **Ordine** ( creazione istanza )
+* E' stato creata un'istanza ord di tipo **TransportOrder** ( creazione istanza )
 * ord è stata associata con maitre  ( associazione formata )
 
-# CO2: inserisciItinerario
+# CO2: insertAddress
 
-**Operazione** inserisciItinerario(indrizzoConsegna, indirizzoMagazzino)
+**Operazione** insertAddress(deliverAddress, enterpriseAddress, hangarAddress)
 
 **Riferimenti** caso d'uso: Richiedi Trasporto
 
 **Precondizioni** è stato creato un nuovo ordine.
 
 **Postcondizioni** 
-* E' stata creata un'istanza itiner di tipo **Itinerario** ( creazione istanza )
-* E' stato associato itiner con normative di tipo **Normative** ( associazione formata )
-* E' stato associato ordine con itiner ( associazione formata )
-* E' stato inizializzato l'attributo itiner.indirizzoDestianzione con l'indirizzo di destinazione ( modifica attributo )
-* E' stato inizializzato l'attributo itiner.indirizzoMagazzino con l'indirizzo del magazzino ( modifica attributo )
+* E' stata creata un'istanza addr di tipo **Address** ( creazione istanza )
+* E' stato associato addr con regulations di tipo **Regulations** ( associazione formata )
+* E' stato associato order con addr ( associazione formata )
+* E' stata creata un'istanza path di tipo **Path** ( creazione istanza )
+* E' stato associato path con regulations di tipo **Regulations** ( associazione formata )
+* E' stato associato order con path ( associazione formata )
 
 # CO3: selezionaPacchi
 
@@ -36,20 +37,20 @@
 
 **Postcondizioni** 
 
-* E' stata istanziata la classe pacco di tipo **Pacco**  ( creazione istanza )
+* E' stata istanziata la classe pack di tipo **Package**  ( creazione istanza )
 * E' stato associato pacco con ord ( associazione formata )
-* E' stato modificato l'attributo ord.listaPacchi ( modifica attributo )
-* E' stata istanziata la classe preventivo di tipo **Preventivo** ( creazione di istanza )
-* E' stata associata ord con preventivo ( associazione formata )
+* E' stato modificato l'attributo pack.orderId ( modifica attributo )
+* E' stata istanziata la classe price di tipo **Price** ( creazione di istanza )
+* E' stata associata ord con price ( associazione formata )
 * E' stata istanziata la classe fasciaOraria di tipo **FasciaOraria** ( creazione di istanza )
 * E' stata associata fasciaOraria con ord ( associazione formata )
 
 # CO4: confermaOrdine
 
-**Operazione** confermaOrdine()
+**Operazione** confirmOrder()
 
 **Riferimenti** caso d'uso: Richiedi Trasporto
 
 **Postcondizioni** 
 
-* E' stato modificato l'attributo ord.confermanto a true ( modifica di attributo )
+* E' stato modificato l'attributo ord.confirmed a true ( modifica di attributo )
