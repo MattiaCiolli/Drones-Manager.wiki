@@ -29,7 +29,7 @@
 
 # CO3: selezionaPacchi
 
-**Operazione** productAnalysis(ProductService $productService, CarrierService $carrierService, OrderService $orderService, PriceService $priceService, Request $request)
+**Operazione** productAnalysis(product<List>)
 
 **Riferimenti** caso d'uso: Richiedi Trasporto
 
