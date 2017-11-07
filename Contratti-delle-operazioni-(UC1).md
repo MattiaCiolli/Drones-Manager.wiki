@@ -29,7 +29,7 @@
 
 # CO3: selezionaPacchi
 
-**Operazione** selezionaPacchi(pacchi:arrayList)
+**Operazione** productAnalysis(ProductService $productService, CarrierService $carrierService, OrderService $orderService, PriceService $priceService, Request $request)
 
 **Riferimenti** caso d'uso: Richiedi Trasporto
 
@@ -37,11 +37,13 @@
 
 **Postcondizioni** 
 
+* E' stata istanziata la classe carr di tipo **Carrier**  ( creazione istanza )
 * E' stata istanziata la classe pack di tipo **Package**  ( creazione istanza )
-* E' stato associato pacco con ord ( associazione formata )
-* E' stato modificato l'attributo pack.orderId ( modifica attributo )
+* E' stato associato pack con carr ( associazione formata )
+* E' stato associato carr con order ( associazione formata )
+* E' stato modificato l'attributo carr.orderId ( modifica attributo )
 * E' stata istanziata la classe price di tipo **Price** ( creazione di istanza )
-* E' stata associata ord con price ( associazione formata )
+* E' stata associata price con order ( associazione formata )
 * E' stata istanziata la classe fasciaOraria di tipo **FasciaOraria** ( creazione di istanza )
 * E' stata associata fasciaOraria con ord ( associazione formata )
 
