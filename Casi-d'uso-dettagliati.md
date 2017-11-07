@@ -1,0 +1,30 @@
+#Caso d'uso UC1: Transport Order #
+
+*Portata:* Applicazione Drones-manager
+
+*Livello:* Obiettivo utente
+
+*Attore primario:* Maitre
+
+*Parti interessate e interessi:* - Maitre: Vuole svolgere in maniera rapida ed efficiente il suo dovere, effettuando un ordine dal catalogo dei prodotti. 
+
+*Pre-condizioni:* Il maitre ha effettuato il login al sistema
+
+*Post-condizioni:* Vengono salvati l'indirizzo di consegna dei prodotti, il percorso che i droni dovranno seguire, la lista dei prodotti e il prezzo dell'intero ordine (prezzo scontato e prezzo non scontato).
+
+*Scenario principale di successo*
+
+1. Maître richiede il servizio di trasporto.
+2. Maître inizia un nuovo ordine.
+3. Maître inserisce l'indirizzo di destinazione.
+4. SYSTEM conferma la validità della destinazione.  
+5. Maître inserisce la quantità di ciascun prodotto da acquistare. 
+6. SYSTEM mostra a runtime il prezzo finale, il costo dei prodotti e la quantità di carriers (ovvero droni) che verranno spediti.
+7. Maître conferma la lista di prodotti da ordinare.
+8. SYSTEM mostra un riepilogo di tutti i prodotti acquistati con relativa suddivisione nei carriers e costo dei prodotti, con informazioni su sconti applicati e costi di spedizione.
+7. Maître conferma l'ordine.
+   
+*Flussi alternativi:*
+ 4.a. L'indirizzo di destinazione immesso si trova ad una distanza maggiore di quella consentita oppure è in una zona soggetta a restrizioni sul volo.
+      4.a.1. SYSTEM  notifica al Maître l'impossibilità di effettuare la consegna a tale indirizzo.
+7.a. Maître non conferma la richiesta di trasporto merci
