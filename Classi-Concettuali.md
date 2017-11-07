@@ -1,5 +1,5 @@
 # Iterazione 1
-Cliente, Impresa, Merce, Lista Merce, Destinazione, Normative, Drone, AddettoDrone, Pilota, Stallo, Prezzo, RegolePrezzi, Richiesta, Status e Vendita.
+Enterprise, Address, Regulations, Price, Path, Carrier, Currency, Hangar, Order, Product, Catalog, Maitre, ProductDescription.
 
 Note:
 * Stallo è un attributo
