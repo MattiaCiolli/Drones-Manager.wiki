@@ -44,3 +44,14 @@
 * E' stata istanziata la classe price di tipo **Price** ( creazione di istanza )
 * E' stata associata price con order ( associazione formata )
 
+
+# CO4: orderSummary
+
+**Operazione** orderSummary()
+
+**Riferimenti** caso d'uso: Richiedi Trasporto
+
+**Precondizioni** è stato creato un nuovo ordine, verificato l'indirizzo di destinazione e confermata lista dei prodotti.
+
+**Postcondizioni** 
+*Le post-condizioni per questa operazione vengono rimandate alla prossima iterazione.
