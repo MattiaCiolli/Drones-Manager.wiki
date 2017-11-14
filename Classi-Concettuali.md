@@ -1,9 +1,5 @@
 # Iterazione 1
-Enterprise, Address, Regulations, Price, Path, Carrier, Currency, Hangar, Order, Product, Catalog, Maitre, ProductDescription.
-
-
-
-
+Enterprise, Address, Regulations, Price, PricePolicy, Path, Carrier, Order, Product, Catalog, Maitre, ProductDescription,
 
 
 
