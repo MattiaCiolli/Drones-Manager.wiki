@@ -26,7 +26,7 @@
 * E' stato associato order con path ( associazione formata )
 * E' stato inizializzato l'attributo path.addressDestination con la geometria del path ( modifica attributo )
 
-# CO3: selezionaPacchi
+# CO3: insertProducts
 
 **Operazione** productAnalysis(product:List)
 
