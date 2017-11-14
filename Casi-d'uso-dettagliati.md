@@ -18,12 +18,12 @@
 2. Maître inizia un nuovo ordine.
 3. Maître inserisce l'indirizzo di destinazione.
 4. SYSTEM conferma che l'indirizzo di destinazione e l'itinerario di volo siano conformi alle normative vigenti.
-5. 1 Maître inserisce la quantità di ciascun prodotto da acquistare. 
-5. 2 SYSTEM mostra a runtime il prezzo finale, il costo dei prodotti e la quantità di carriers (ovvero droni) che verranno spediti.
-6. Maître conferma la lista di prodotti da ordinare.
-7. SYSTEM mostra un riepilogo di tutti i prodotti acquistati con relativa suddivisione nei carriers e costo dei prodotti, con informazioni su sconti applicati e costi di spedizione.
+5. Maître inserisce la quantità di ciascun prodotto da acquistare. 
+6. SYSTEM mostra a runtime il prezzo finale, il costo dei prodotti e la quantità di carriers (ovvero droni) che verranno spediti.
+7. Maître conferma la lista di prodotti da ordinare.
+8. SYSTEM mostra un riepilogo di tutti i prodotti acquistati con relativa suddivisione nei carriers e costo dei prodotti, con informazioni su sconti applicati e costi di spedizione.
    
-**Flussi alternativi:*
+**Flussi alternativi:**
  4.a. L'indirizzo di destinazione immesso si trova ad una distanza maggiore di quella consentita oppure è in una zona soggetta a restrizioni sul volo.
       4.a.1. SYSTEM  notifica al Maître l'impossibilità di effettuare la consegna a tale indirizzo.
 6.a. Maître non conferma la richiesta di trasporto merci
