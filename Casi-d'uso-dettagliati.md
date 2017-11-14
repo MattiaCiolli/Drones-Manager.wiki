@@ -22,6 +22,7 @@
 6. SYSTEM mostra a runtime il prezzo finale, il costo dei prodotti e la quantità di carriers (ovvero droni) che verranno spediti.
 7. Maître conferma la lista di prodotti da ordinare.
 8. SYSTEM mostra un riepilogo di tutti i prodotti acquistati con relativa suddivisione nei carriers e costo dei prodotti, con informazioni su sconti applicati e costi di spedizione.
+I punti 5 e 6 vengono ripetuti fino a che il Maître non conferma la lista dei prodotti da ordinare.
    
 **Flussi alternativi:**
  4.a. L'indirizzo di destinazione immesso si trova ad una distanza maggiore di quella consentita oppure è in una zona soggetta a restrizioni sul volo.
