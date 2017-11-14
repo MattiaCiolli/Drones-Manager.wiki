@@ -14,9 +14,9 @@
 
 **Scenario principale di successo**
 
-1. Maître richiede il servizio di trasporto.
-2. Maître inizia un nuovo ordine.
-3. Maître inserisce l'indirizzo di destinazione.
+0. Maître richiede il servizio di trasporto.
+1. Maître inizia un nuovo ordine.
+2. Maître inserisce l'indirizzo di destinazione.
 4. SYSTEM conferma che l'indirizzo di destinazione e l'itinerario di volo siano conformi alle normative vigenti.
 5. Maître inserisce la quantità di ciascun prodotto da acquistare. 
 6. SYSTEM mostra a runtime il prezzo finale, il costo dei prodotti e la quantità di carriers (ovvero droni) che verranno spediti.
