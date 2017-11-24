@@ -10,7 +10,7 @@
 
 **Pre-condizioni:** L'impresa è identificata e autenticata tramite login del maitre, ha accesso al servizio trasporto merci e ha già predisposto un catalogo di prodotti trasportabili.	
 
-**Post-condizioni:** Vengono salvati l'indirizzo di consegna dei prodotti, il percorso che i droni dovranno seguire, la lista dei prodotti e il prezzo dell'intero ordine (prezzo scontato e prezzo non scontato).
+**Post-condizioni:** Il sistema prende in carico la gestione del trasporto della merce. Il sistema notifica all'addetto al drone i parametri necessari per il compimento del suo lavoro. Il sistema ha controllato il rispetto delle normative imposte. Le imposte sono state calcolate correttamente.
 
 **Scenario principale di successo**
 
