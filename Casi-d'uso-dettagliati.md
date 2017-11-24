@@ -27,6 +27,7 @@ I punti 5 e 6 vengono ripetuti fino a che il Maître non conferma la lista dei p
    
 **Flussi alternativi:**
  4.a. L'indirizzo di destinazione immesso si trova ad una distanza maggiore di quella consentita oppure è in una zona soggetta a restrizioni sul volo.
+
       4.a.1. SYSTEM  notifica al Maître l'impossibilità di effettuare la consegna a tale indirizzo.
 6.a. Maître non conferma la richiesta di trasporto merci
 
