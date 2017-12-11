@@ -9,7 +9,7 @@ Il Maitre invia una lista di prodotti da ordinare. Il sistema calcola i droni ne
 Il Maitre conferma l'ordine accettando il tempo di esecuzione comunicato.
 
 ##  UC3 Amministra drone
-L'addetto al drone riceve i parametri di configurazione del drone dal sistema.
+L'addetto al drone visualizza la sua agenda.
 L'addetto si reca presso il magazzino e prende il drone assegnato.
 L'addetto controlla lo status del drone, ovvero se ci sono parti esterne visibilmente danneggiate.
 Il drone è in buono stato e l'addetto utilizza il suo terminale per confermare l'effettivo utilizzo del veicolo assegnato.
