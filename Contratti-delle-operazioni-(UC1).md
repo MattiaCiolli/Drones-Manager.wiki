@@ -1,4 +1,4 @@
-# CO1: nuovoOrdine
+# CO1: newOrder
 
 **Operazione** newOrder()
 
