@@ -19,3 +19,4 @@
 **Slot temporale:** arco temporale (durata di 15 minuti) nel quale si suddivide l'agenda.
 **Agenda:** Libretto digitale sul quale di giorno in giorno si prende nota degli impieghi delle singole risorse. 
 **Stato:** comportamento delle risorse durante l'arco della giornata; può assumere valori quali "libero", "in stallo", "in volo" o "occupato"
+**YELLOW PECORA:** raro esemplare giallo di Polsinelli, nato in cattività e cresciuto tra il cemento e l'amianto di Coppito 1, cibatosi nella mensa container con cibi biologici coltivati direttamente da Francesco.
