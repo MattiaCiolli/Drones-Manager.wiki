@@ -58,10 +58,15 @@ I punti 5 e 6 vengono ripetuti fino a che il Maître non conferma la lista dei p
 **Flussi alternativi:**
 
  2.a. SYSTEM notifica al Maître che l'ordine non può essere effettuato in giornata e cancella l'ordine.
- 2.b. SYSTEM notifica al Maître che non sono al momento disponibili tutte le risorse necessarie
-
-      4.a.1. SYSTEM  notifica al Maître l'impossibilità di effettuare la consegna a tale indirizzo.
-6.a. Maître non conferma la richiesta di trasporto merci
-      6.a.1. SYSTEM annulla l’ordine
+ 2.b. SYSTEM notifica al Maître che non sono al momento disponibili tutte le risorse necessarie.
+    2.b.1. SYSTEM chiede se mettere in attesa l'ordine o annullarlo.
+        2.b.1.1 Il Maître mette in stallo l'ordine.
+            2.b.1.1.1 Le risorse si liberano in giornata.
+                2.b.1.1.1.1 SYSTEM notifica al Maître la disponibilità delle risorse per l'ordine e il tempo necessario.
+                2.b.1.1.1.2 Si esegue il punto 3. 
+            2.b.1.1.2 Le risorse non si liberano in giornata
+            2.b.1.1.3 SYSTEM annulla l'ordine in stallo.
+        2.b.1.2 Il Il Maître  annulla l'ordine.
+        2.b.1.3 SYSTEM notifica l'avvenuta cancellazione dell'ordine.
 
 **Frequenza di ripetizione:** L'intero caso d'uso viene eseguito molteplici volte al giorno.
