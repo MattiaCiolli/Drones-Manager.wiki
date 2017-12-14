@@ -14,3 +14,7 @@
 
 **Carrier:** è il contenitore che l'azienda fornisce alle piccole medie imprese, utilizzato per il trasporto della merce. All'interno ci sono cells. Il contenitore è largo n slot. 
 
+## Iterazione 2
+
+**Slot temporale:** arco temporale (durata di 15 minuti) nel quale si suddivide l'agenda.
+**agenda:** Libretto digitale sul quale di giorno in giorno si prende nota degli impieghi delle singole risorse. 
