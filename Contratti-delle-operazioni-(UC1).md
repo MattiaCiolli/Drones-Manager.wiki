@@ -8,7 +8,7 @@
 * Il maitre ha effettuato il login 
 
 **Postcondizioni** 
-* E' stato creata un'istanza ord di tipo **TransportOrder** ( creazione istanza )
+* E' stata creata un'istanza ord di tipo **TransportOrder** ( creazione istanza )
 * ord è stata associata con maitre  ( associazione formata )
 
 # CO2: insertAddress
