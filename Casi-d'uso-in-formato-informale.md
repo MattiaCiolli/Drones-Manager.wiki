@@ -5,7 +5,7 @@ Il maitre visualizza la lista di prodotti dell’impresa a cui afferisce e inser
 Il sistema mostra il prezzo totale con il rispettivo costo di trasporto ed eventuali sconti applicati. 
 
 ##  UC2 Sincronizza risorse
-Il Maitre invia una lista di prodotti da ordinare. Il sistema calcola i droni necessari al trasporto e sincronizza l'addetto, il pilota e i droni tramite le loro agende, cercando gli slot di tempo ottimali per eseguire l'ordine. Una volta trovati tali slot, mette in stallo le risorse e comunica il tempo preventivato per l'esecuzione dell'ordine al Maitre. 
+Il Maitre richiede il tempo necessario per l'invio dei prodotti da ordinare. Il sistema sincronizza l'addetto, il pilota e i droni tramite le loro agende, cercando gli slot di tempo ottimali per eseguire l'ordine. Una volta trovati tali slot, mette in stallo le risorse e comunica il tempo preventivato per l'esecuzione dell'ordine al Maitre. 
 Il Maitre conferma l'ordine accettando il tempo di esecuzione comunicato.
 
 ##  UC3 Amministra drone
