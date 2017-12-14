@@ -34,6 +34,9 @@ I punti 5 e 6 vengono ripetuti fino a che il Maître non conferma la lista dei p
 
 **Frequenza di ripetizione:** L'intero caso d'uso viene eseguito molteplici volte al giorno.
 
+
+
+
 #Caso d'uso UC2: Sincronizza risorse 
 
 **Portata:** Applicazione Drones-manager
