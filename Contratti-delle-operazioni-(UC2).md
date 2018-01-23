@@ -25,3 +25,4 @@
 **Postcondizioni** 
 * E' stato modificato l'attributo stato dello slot delle agende delle risorse Pilota, Drone e Addetto da stallo in occupato
 * E' stato modificato l'attributo stato di transportOrder in confermato
+* E' stata notificata la modifica delle agende delle risorse
