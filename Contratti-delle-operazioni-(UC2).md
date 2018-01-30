@@ -8,8 +8,6 @@
 * Il maitre ha richiesto il tempo stimato per la consegna dell'ordine
 
 **Postcondizioni** 
-* E' stato creato l'oggetto SyncTable
-* E' stato associato SyncTable ai Carrier
 * Viene modificato l'attributo DeliverTime dell'oggetto TransportOrder
 * E' stato modificato l'attributo stato dello slot delle agende delle risorse Pilota, Drone e Addetto
 
