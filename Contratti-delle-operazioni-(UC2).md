@@ -5,6 +5,7 @@
 **Riferimenti** caso d'uso Sincronizza Risorse
 
 **Precondizioni** 
+* E' stato completato il processo di creazione dell'ordine
 * Il maitre ha richiesto il tempo stimato per la consegna dell'ordine
 
 **Postcondizioni** 
@@ -18,7 +19,7 @@
 **Riferimenti** caso d'uso Sincronizza Risorse
 
 **Precondizioni** 
-* Il maitre dopo aver visualizzato il tempo stimato per la consegna, conferma l'ordine
+* Il maitre, dopo aver visualizzato il tempo stimato per la consegna, conferma l'ordine
 
 **Postcondizioni** 
 * E' stato modificato l'attributo stato dello slot delle agende delle risorse Pilota, Drone e Addetto da stallo in occupato
