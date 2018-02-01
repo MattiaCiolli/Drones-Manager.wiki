@@ -3,6 +3,7 @@
 **Operazione** getTimeDelivery()
 
 **Riferimenti** caso d'uso Synchronize resources
+
 **Precondizioni** 
 * E' stato completato il processo di creazione dell'ordine
 * Il maitre ha richiesto il tempo stimato per la consegna dell'ordine
