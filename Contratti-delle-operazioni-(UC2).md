@@ -2,8 +2,7 @@
 
 **Operazione** getTimeDelivery()
 
-**Riferimenti** caso d'uso Sincronizza Risorse
-
+**Riferimenti** caso d'uso Synchronize resources
 **Precondizioni** 
 * E' stato completato il processo di creazione dell'ordine
 * Il maitre ha richiesto il tempo stimato per la consegna dell'ordine
@@ -16,7 +15,7 @@
 
 **Operazione** confirmOrder()
 
-**Riferimenti** caso d'uso Sincronizza Risorse
+**Riferimenti** caso d'uso Synchronize resources
 
 **Precondizioni** 
 * Il maitre, dopo aver visualizzato il tempo stimato per la consegna, conferma l'ordine
